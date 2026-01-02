@@ -1,0 +1,5 @@
+{
+  "name": "Movie Night BINGO Royale",
+  "description": "A dynamic, generative Movie Night BINGO application featuring interactive flip-squares, holiday-themed UI, and a customizable word bank powered by Gemini.",
+  "requestFramePermissions": []
+}
